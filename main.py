@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I deployed at 4:58 on Friday; the bug politely waited for my first "
-    "sip of beer before introducing itself to 40,000 users."
+    "Deployed Friday 4:58pm. The bug waited for my first sip of beer, "
+    "then paged me, my manager, and 40,000 users, in that order."
 )
 
 os.makedirs("/output", exist_ok=True)
