@@ -1,7 +1,7 @@
 import os
 
 LINE = (
-    "Deployed Friday 4:58pm. The bug waited for my first sip of beer, "
+    "Deployed Friday 4:58pm. The bug politely waited for my first sip of beer, "
     "then paged me, my manager, and 40,000 users, in that order."
 )
 
